@@ -1,0 +1,7 @@
+switch_name,vlan_id,vlan_name,port_mode,ports
+DEMO-SW1,10,STAFF,access,Fa0/1-3
+DEMO-SW1,10,STAFF,access,"Fa0/5,Fa0/7"
+DEMO-SW1,20,GUEST,access,Fa0/10
+DEMO-SW1,99,MGMT,vlan_only,
+DEMO-SW1,,,trunk,Gi0/1-2
+DEMO-SW2,,,basic,

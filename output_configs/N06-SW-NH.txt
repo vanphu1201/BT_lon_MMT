@@ -1,0 +1,12 @@
+! ============================================================
+! Cau hinh tu dong cho Switch: N06-SW-NH
+! Sinh boi Cong cu CLO4 - Nhom 06 (De 6: Khach san 5 tang)
+! ============================================================
+enable
+configure terminal
+hostname N06-SW-NH
+no ip domain-lookup
+banner motd # HE THONG MANG KHACH SAN 5 TANG - NHOM 06 (DE 6) - CHI NHAN VIEN DUOC UY QUYEN MOI TRUY CAP #
+!
+end
+write memory

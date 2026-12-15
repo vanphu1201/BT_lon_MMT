@@ -1,0 +1,66 @@
+! ============================================================
+! Cau hinh tu dong cho Switch: N06-SW-CORE
+! Sinh boi Cong cu CLO4 - Nhom 06 (De 6: Khach san 5 tang)
+! ============================================================
+enable
+configure terminal
+hostname N06-SW-CORE
+no ip domain-lookup
+banner motd # HE THONG MANG KHACH SAN 5 TANG - NHOM 06 (DE 6) - CHI NHAN VIEN DUOC UY QUYEN MOI TRUY CAP #
+!
+! --- Khoi tao VLAN ---
+vlan 10
+ name KHACH_T1
+ exit
+vlan 20
+ name KHACH_T2
+ exit
+vlan 30
+ name KHACH_T3
+ exit
+vlan 40
+ name KHACH_T4
+ exit
+vlan 50
+ name KHACH_T5
+ exit
+vlan 60
+ name CAMERA
+ exit
+vlan 70
+ name QUANLY
+ exit
+vlan 80
+ name LETAN
+ exit
+vlan 90
+ name SERVER
+ exit
+!
+! --- Cau hinh cong Access / Trunk ---
+interface Fa0/12
+ switchport mode access
+ switchport access vlan 70
+ no shutdown
+ exit
+interface Fa0/11
+ switchport mode access
+ switchport access vlan 80
+ no shutdown
+ exit
+interface Fa0/10
+ switchport mode access
+ switchport access vlan 90
+ no shutdown
+ exit
+interface Gi0/1
+ switchport mode trunk
+ no shutdown
+ exit
+interface range Fa0/1-5
+ switchport mode trunk
+ no shutdown
+ exit
+!
+end
+write memory

@@ -1,0 +1,8 @@
+switch_name,vlan_id,vlan_name,port_mode,ports
+ERR-SW1,10,KHACH_T1,access,Fa0/1-3
+ERR-SW1,20,KHACH_T2,access,Fa0/2
+ERR-SW1,10,TEN_KHAC,vlan_only,
+ERR-SW1,5000,SAI_ID,access,Fa0/10
+ERR-SW1,30,CO KHOANG TRANG,access,Fa0/11
+ERR-SW1,,,trunk,Fa0/25
+ERR-SW1,1002,RESERVED_VLAN,access,Fa0/13
